@@ -1,0 +1,60 @@
+{
+  "business": {
+    "id": "fba7af05-d81b-4ee4-a8e6-f9de86432c3f",
+    "name": "ALÇATI EMLAK",
+    "category": "Emlak",
+    "google_types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "rating": 4.5,
+    "review_count": 62,
+    "address": "Kayabaşı, Unnamed Road, 34494 Başakşehir/İstanbul",
+    "phone": "0505 582 28 41",
+    "google_maps_url": "https://maps.google.com/?cid=8232045908899594288&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA",
+    "opening_hours": null,
+    "website": null,
+    "instagram_url": null,
+    "facebook_url": null
+  },
+  "ai_analysis": {
+    "summary": "ALÇATİ EMLAK, İstanbul'un Başakşehir bölgesinde emlak işlemleri sunan bağımsız bir ajansıdır.",
+    "siteType": "LANDING_PAGE",
+    "brandTone": "Profesyonel ve güven veren",
+    "typography": "Montserrat + Lato",
+    "generatedAt": "2026-08-04T23:42:22.050Z",
+    "colorPalette": [
+      "Daha parlak bir gün (Harita Mavisi #4567B7)",
+      "Açık Renkli bir Şehir #F7F7F7",
+      "Yeşil Renk (Yaprak Yeşili #2ECC40)"
+    ],
+    "layoutConcept": "Sahiplerinin emlak işiyle ilgili yaşadıkları zorlukların çözümünü sunma hedefiyle bir web sitesi tasarlamak.",
+    "pageStructure": [
+      "Anasayfa",
+      "Hakkımızda",
+      "Hizmetler",
+      "İletişim",
+      "Sözleşme",
+      "İrtibat",
+      "Dökümantasyon",
+      "Kurumsal Bilgi",
+      "Bize Ulaşın"
+    ],
+    "targetAudience": "Başakşehir bölgesinde yaşamına emlak işlemleri alanında ihtiyaç duyduğunda, alanında uzman bir çözüm ortağı ile çalışmak istemeyi seçen bireyler.",
+    "competitorNotes": "ALÇATİ EMLAK ile karşılaştırılması en doğru yapılan emlak danışmanlığı hizmetleri için rakip olmayan bir ajandır.",
+    "signatureElement": "Koyu gri kartlar ile derin ve şeffaf etkiler oluşturmaktır.",
+    "suggestedServices": [
+      "LANDING_PAGE",
+      "KURUMSAL WEB SITESİ",
+      "Mobil Uyumluluk",
+      "SEO"
+    ],
+    "uniqueSellingPoints": [
+      "Profesyonel ekibi ile emlak işlemleri",
+      "Bölge expertizine sahip",
+      "Hem satın al, hem de satmak için destek"
+    ]
+  }
+}

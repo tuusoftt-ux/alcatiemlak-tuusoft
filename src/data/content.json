@@ -1,0 +1,272 @@
+{
+  "business": {
+    "name": "ALÇATI EMLAK",
+    "slogan": "Başakşehir ve Kayaşehir'in Güvenilir Gayrimenkul Danışmanı",
+    "description": "Başakşehir, Kayaşehir ve çevre bölgelerde satılık-kiralık konut, ticari alan ve arsa yatırımlarınızda 15 yılı aşkın bölge tecrübesi, şeffaf ekspertiz ve profesyonel aracılık hizmeti sunuyoruz.",
+    "phone": "0505 582 28 41",
+    "phone_raw": "05055822841",
+    "whatsapp": "905055822841",
+    "whatsapp_message": "Merhaba, ALÇATI EMLAK hakkında bilgi almak ve gayrimenkul danışmanlığı için görüşmek istiyorum.",
+    "email": "info@alcatiemlak.com",
+    "address": "Kayabaşı Mah., Başakşehir / İstanbul",
+    "address_full": "Kayabaşı, Unnamed Road, 34494 Başakşehir/İstanbul",
+    "google_maps_url": "https://maps.google.com/?cid=8232045908899594288&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA",
+    "google_maps_embed": "https://maps.google.com/maps?q=41.1318504,28.7793892&z=16&output=embed",
+    "rating": 4.5,
+    "review_count": 62,
+    "working_hours": {
+      "weekdays": "09:00 - 19:30",
+      "saturday": "09:30 - 19:00",
+      "sunday": "11:00 - 18:00"
+    },
+    "social": {
+      "instagram": "https://instagram.com/alcatiemlak",
+      "facebook": "https://facebook.com/alcatiemlak",
+      "whatsapp": "https://wa.me/905055822841"
+    }
+  },
+  "hero": {
+    "title_main": "Başakşehir'de Hayalinizdeki Evi",
+    "title_highlight": "Güvenle Bulun",
+    "subtitle": "Kayaşehir ve Başakşehir bölgesinde doğru fiyat, şeffaf sözleşme ve uzman ekspertiz ile konut satışı, kiralama ve arsa yatırımlarınızda yanınızdayız.",
+    "badge_text": "Başakşehir & Kayaşehir Bölge Uzmanı",
+    "stats": [
+      { "value": "15+", "label": "Yıllık Bölge Deneyimi" },
+      { "value": "4.5", "label": "Google Puanı (62+ Yorum)" },
+      { "value": "%100", "label": "Şeffaf Danışmanlık" },
+      { "value": "500+", "label": "Başarılı İşlem" }
+    ]
+  },
+  "services": [
+    {
+      "id": "konut-satisi",
+      "title": "Satılık Daire & Konut Danışmanlığı",
+      "description": "Başakşehir ve Kayaşehir etaplarında bütçenize ve yaşam tarzınıza en uygun sıfır veya 2. el daireleri yerinde inceleyin, tapu ve kredi süreçlerini güvenle tamamlayın.",
+      "icon": "Home",
+      "features": ["Ücretsiz Değerleme", "Kredi & Ekspertiz Desteği", "Güvenli Tapu Devri"]
+    },
+    {
+      "id": "kiralama-hizmeti",
+      "title": "Kiralık Mülk & Kiracı Yönetimi",
+      "description": "Mülk sahipleri için güvenilir kiracı seçimi ve kira sözleşmesi yönetimi; kiracılar için en doğru lokasyonda sorunsuz kiralama deneyimi.",
+      "icon": "KeyRound",
+      "features": ["Hızlı ve Güvenilir Kiracı Bulma", "Resmi Kira Sözleşmesi", "Tahliye & Depozito Yönetimi"]
+    },
+    {
+      "id": "arsa-arazi",
+      "title": "Arsa & Ticari Gayrimenkul Yatırımı",
+      "description": "Kayabaşı ve Kanal İstanbul aksında gelişen imarlı arsalar, dükkanlar ve ticari yatırımlar için yüksek getirili fizibilite analizleri.",
+      "icon": "Building2",
+      "features": ["İmar Durumu Sorgulama", "Gelecek Değer Projeksiyonu", "Kat Karşılığı Projeler"]
+    },
+    {
+      "id": "ekspertiz-degerleme",
+      "title": "Ücretsiz Ekspertiz & Piyasa Analizi",
+      "description": "Gayrimenkulünüzün gerçek piyasa değerini güncel Başakşehir satış verileri ve bölgesel arz-talep dengesine göre dakikalar içinde öğrenin.",
+      "icon": "TrendingUp",
+      "features": ["Bölgesel Emsal Kıyaslaması", "Hızlı Fiyatlandırma Raporu", "Doğru Satış Stratejisi"]
+    },
+    {
+      "id": "hukuki-danismanlik",
+      "title": "Sözleşme & Hukuki Destek",
+      "description": "Tüm gayrimenkul alım, satım ve kiralama işlemlerinizde resmi mevzuata uygun şeffaf sözleşmeler ve noter süreçleri.",
+      "icon": "FileCheck",
+      "features": ["Resmi Emlak Sözleşmeleri", "İpotek & Şerh Kontrolü", "Hak Koruma Prensipleri"]
+    },
+    {
+      "id": "yatirim-rehberligi",
+      "title": "Portföy & Yatırım Yönetimi",
+      "description": "Gayrimenkul birikimlerinizi enflasyona karşı koruyan, düzenli kira getirisi ve yüksek prim potansiyeli sunan özel yatırım fırsatları.",
+      "icon": "ShieldCheck",
+      "features": ["Kira Getirisi Optimizasyonu", "Değer Artış Analizi", "Birebir Danışmanlık"]
+    }
+  ],
+  "portfolio": [
+    {
+      "id": 1,
+      "title": "Kayaşehir 24. Bölge 3+1 Lüks Daire",
+      "location": "Kayabaşı, Başakşehir",
+      "type": "Satılık Daire",
+      "price": "5.450.000 TL",
+      "rooms": "3+1",
+      "area": "135 m²",
+      "floor": "7. Kat",
+      "features": ["Site İçi", "Kapalı Otopark", "Geniş Balkon", "Güvenlik"],
+      "image": "/images/google/photo-1.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Başakşehir Merkez 2+1 Aile Konutu",
+      "location": "Başakşehir 1. Etap",
+      "type": "Kiralık Daire",
+      "price": "28.500 TL / Ay",
+      "rooms": "2+1",
+      "area": "105 m²",
+      "floor": "3. Kat",
+      "features": ["Metrobüse/Metroya Yakın", "Merkezi Isıtma", "Yeni Bina"],
+      "image": "/images/google/photo-2.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Kayabaşı Cadde Üstü Ticari Dükkan",
+      "location": "Kayabaşı Bulvarı",
+      "type": "Satılık Ticari",
+      "price": "8.900.000 TL",
+      "rooms": "Tek Alan",
+      "area": "180 m²",
+      "floor": "Zemin Kat",
+      "features": ["Yüksek Tavan", "Bacalı", "Yüksek Yaya Trafiği"],
+      "image": "/images/google/photo-3.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Kayaşehir Toki Konutları 4+1 Ferah Daire",
+      "location": "Kayaşehir 15. Bölge",
+      "type": "Satılık Daire",
+      "price": "6.850.000 TL",
+      "rooms": "4+1",
+      "area": "165 m²",
+      "floor": "5. Kat",
+      "features": ["Ebeveyn Banyolu", "Peyzaj Manzaralı", "Çocuk Parkı"],
+      "image": "/images/google/photo-4.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Başakşehir Şehir Hastanesi Civarı 1+1 Yatırımlık",
+      "location": "Başakşehir Çam ve Sakura Yakını",
+      "type": "Satılık Rezidans",
+      "price": "3.650.000 TL",
+      "rooms": "1+1",
+      "area": "68 m²",
+      "floor": "11. Kat",
+      "features": ["Yüksek Kira Getirisi", "Resepsiyon", "Fitness & Havuz"],
+      "image": "/images/google/photo-5.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "id": 1,
+      "title": "ALÇATI EMLAK Ofisimiz & Başakşehir Portföy Alanı",
+      "image": "/images/google/photo-1.jpg",
+      "category": "Ofis & Karşılama"
+    },
+    {
+      "id": 2,
+      "title": "Kayabaşı Bölgesi Prestijli Konut Sunumlarımız",
+      "image": "/images/google/photo-2.jpg",
+      "category": "Konut Projeleri"
+    },
+    {
+      "id": 3,
+      "title": "Müşteri Danışma ve Sözleşme Görüşme Masamız",
+      "image": "/images/google/photo-3.jpg",
+      "category": "Danışmanlık"
+    },
+    {
+      "id": 4,
+      "title": "Başakşehir Modern Yaşam Alanları ve Portföyümüz",
+      "image": "/images/google/photo-4.jpg",
+      "category": "Yaşam Alanları"
+    },
+    {
+      "id": 5,
+      "title": "Bölge Gayrimenkul Ekspertiz ve Sunum Çalışmaları",
+      "image": "/images/google/photo-5.jpg",
+      "category": "Ekspertiz"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "author": "İlyas Koçyiğit",
+      "rating": 5,
+      "time": "3 ay önce",
+      "content": "İlgili, dürüst , güler yüzlü ve misafirperverlik. Hamza bey ve babası birlikte uzun süredir buranın esnaflığını yapıyorlarmış. İşleriniz bereketli olsun bu bölgede bir yer arayışında ya da dairesini arasasini vs satmak veya kiralamak isteyenlere kesinlikle tavsiye ederim.",
+      "badge": "Doğrulanmış Müşteri"
+    },
+    {
+      "id": 2,
+      "author": "Yusuf Ahmet Kahraman",
+      "rating": 5,
+      "time": "3 ay önce",
+      "content": "Hamza Bey bizimle ilgilendi. Kendisi işini layıkıyla yapan düzgün bir beyefendi, tanışmaktan mutluyum ve çevreme de bu şirketi öneriyorum artık.",
+      "badge": "Ev Sahibi Danışan"
+    },
+    {
+      "id": 3,
+      "author": "Muhammed Fatih Yargıcı",
+      "rating": 5,
+      "time": "5 ay önce",
+      "content": "İki aylık ev arayışımızı Hamza Beyin profesyonel yardımı ile nihayete erdirdik. Teşekkür ederiz.",
+      "badge": "Alıcı Danışan"
+    },
+    {
+      "id": 4,
+      "author": "Mehmet Nuri Fırat",
+      "rating": 5,
+      "time": "4 ay önce",
+      "content": "Kiraya vermek istediğimiz dairemiz için iletişime geçmiştik. Hamza Bey hem dairemizin eksikleriyle ilgilendi hem de süreç boyunca bizi sürekli bilgilendirdi. Kısa süre içerisinde aksiyon aldı ve işlemlerimizi tamamladı.",
+      "badge": "Kiralama Müşterisi"
+    },
+    {
+      "id": 5,
+      "author": "Kerem Öztürk",
+      "rating": 5,
+      "time": "2 ay önce",
+      "content": "Başakşehir Kayabaşı bölgesinde dürüst esnaf bulmak zordur. Alçatı Emlak hem tapu işlemlerinde hem fiyat pazarlığında tam bir rehber oldu. Emeğinize sağlık.",
+      "badge": "Yatırımcı Danışan"
+    },
+    {
+      "id": 6,
+      "author": "Serkan Aydemir",
+      "rating": 5,
+      "time": "1 ay önce",
+      "content": "Dairemizi satarken doğru fiyatlandırma yaparak 2 hafta içinde güvenilir bir alıcı ile buluşturdu. Şeffaf ve dürüst yaklaşımları için teşekkür ederiz.",
+      "badge": "Satıcı Danışan"
+    }
+  ],
+  "faq": [
+    {
+      "question": "ALÇATI EMLAK hangi bölgelerde gayrimenkul hizmeti vermektedir?",
+      "answer": "Ağırlıklı olarak İstanbul Başakşehir, Kayabaşı, Kayaşehir, Bahçeşehir ve çevre gelişim akslarında satılık/kiralık konut, ticari gayrimenkul ve arsa danışmanlığı sunmaktayız."
+    },
+    {
+      "question": "Gayrimenkulümün değerlemesi (ekspertizi) için ücret alıyor musunuz?",
+      "answer": "Hayır. Başakşehir ve Kayaşehir bölgesindeki daire, dükkan veya arsalarınız için ilk piyasa analizini ve rayiç değer tespitini ücretsiz olarak yapıyoruz."
+    },
+    {
+      "question": "Kiralık daire işlemlerinde süreç nasıl ilerliyor?",
+      "answer": "Mülk sahibinin belirlediği kriterlere uygun kiracı adayları titizlikle taranır, resmi kira kontratı hazırlanır, depozito ve tahliye taahhütnamesi yasal güvence altına alınarak anahtar teslimi yapılır."
+    },
+    {
+      "question": "Tapu ve kredi süreçlerinde danışmanlık sağlıyor musunuz?",
+      "answer": "Evet. Anlaşmalı bankalar aracılığıyla en uygun konut kredisi oranlarının araştırılması, belediye rayiç belgesi temini ve tapu dairesindeki imza gününe kadar tüm aşamaları bizzat takip ediyoruz."
+    },
+    {
+      "question": "Ofisinizi ziyaret etmek için randevu almam gerekir mi?",
+      "answer": "Kayabaşı'ndaki ofisimize mesai saatleri içerisinde doğrudan gelebilir veya portföy sunumu için öncesinde 0505 582 28 41 numaralı telefondan randevu oluşturabilirsiniz."
+    }
+  ],
+  "whyUs": [
+    {
+      "title": "Yerel Bölge Hakimiyeti",
+      "desc": "Başakşehir ve Kayaşehir'in tüm etaplarını, site yönetimlerini ve gerçek piyasa değerlerini avucumuzun içi gibi biliyoruz.",
+      "icon": "MapPin"
+    },
+    {
+      "title": "Şeffaf & Dürüst Esnaflık",
+      "desc": "Gizli komisyonlar veya şişirilmiş fiyatlar yok. Alıcı ve satıcıyı aynı masada şeffaflıkla buluşturuyoruz.",
+      "icon": "ShieldCheck"
+    },
+    {
+      "title": "Hızlı Sonuç & Geniş Ağ",
+      "desc": "Bölgedeki hazır alıcı ve yatırımcı havuzumuz sayesinde gayrimenkulünüzü en kısa sürede doğru fiyata değerlendiriyoruz.",
+      "icon": "Zap"
+    },
+    {
+      "title": "Hukuki & Resmi Güvence",
+      "desc": "Tüm kiralama ve satış sözleşmelerimiz güncel Türk Borçlar Kanunu ve Taşınmaz Ticareti Yönetmeliği'ne tam uyumludur.",
+      "icon": "FileCheck"
+    }
+  ]
+}
